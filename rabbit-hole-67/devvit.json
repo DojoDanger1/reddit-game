@@ -41,19 +41,13 @@
     "nounSearch": "/internal/menu/noun-results"
   },
   "permissions": {
-        "redis": true,
+    "redis": true,
     "reddit": {
       "enable": true,
       "asUser": [
         "SUBMIT_POST",
         "SUBMIT_COMMENT",
         "SUBSCRIBE_TO_SUBREDDIT"
-      ]
-    },
-    "http" : {
-      "enable": true,
-      "domains": [
-        "oath.reddit.com"
       ]
     }
   },

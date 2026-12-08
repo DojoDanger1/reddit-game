@@ -17,7 +17,7 @@ export function rankTitleNouns(titles: readonly string[]) {
         counts.set(word, (counts.get(word) ?? 0) + 1);
       });
   }
-  return Array.from(counts, ([word, count]) => ({ word, count }))
-    .sort((a, b) => b.count - a.count || a.word.localeCompare(b.word, 'en'))
+  return Array.from(counts, ([word, count]) => ({ word, weight: count }))
+    .sort((a, b) => b.weight - a.weight || a.word.localeCompare(b.word, 'en'))
     .slice(0, 6);
 }

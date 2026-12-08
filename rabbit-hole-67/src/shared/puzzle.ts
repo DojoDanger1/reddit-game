@@ -62,13 +62,7 @@ export type Puzzle = {
  * }
  */
 
-export function generatePuzzle(posts: any[], subreddits: any[], focus: string) {
-  // Your puzzle generation logic
-
-  // const randomPost = posts[
-  //   Math.floor(Math.random() * posts.length)
-  // ];
-
+export function generatePuzzle(posts: any[], subreddits: any[], focus: string, nouns: any[]) {
   return {
     number: 37,
     date: '2026-12-07',
@@ -118,18 +112,8 @@ export function generatePuzzle(posts: any[], subreddits: any[], focus: string) {
       },
     ],
     words: {
-      options: ['pan', 'seasoning', 'egg', 'rust', 'skillet', 'oil'],
-      cloud: [
-        { word: 'pan', weight: 0.7 },
-        { word: 'egg', weight: 0.55 },
-        { word: 'seasoning', weight: 1 },
-        { word: 'oil', weight: 0.45 },
-        { word: 'rust', weight: 0.35 },
-        { word: 'skillet', weight: 0.3 },
-        { word: 'cornbread', weight: 0.2 },
-        { word: 'flaxseed', weight: 0.15 },
-        { word: 'lodge', weight: 0.15 },
-      ],
+      options: nouns.map(n => n.word),
+      cloud: nouns
     },
   };
 }
