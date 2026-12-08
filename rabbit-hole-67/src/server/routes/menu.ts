@@ -10,7 +10,7 @@ menu.post('/post-create', async (c) => {
 
     return c.json<UiResponse>(
       {
-        navigateTo: `https://reddit.com/comments/${post.id}`,
+        navigateTo: `https://www.reddit.com/comments/${post.id.replace(/^t3_/, '')}/`,
       },
       200
     );
