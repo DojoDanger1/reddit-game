@@ -32,6 +32,7 @@
     ]
   },
   "permissions": {
+        "redis": true,
     "reddit": {
       "enable": true,
       "asUser": [
@@ -39,6 +40,14 @@
         "SUBMIT_COMMENT",
         "SUBSCRIBE_TO_SUBREDDIT"
       ]
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "daily-post": {
+        "endpoint": "/internal/scheduler/daily-post",
+        "cron": "0 0 * * *"
+      }
     }
   },
   "triggers": {
