@@ -28,10 +28,20 @@
         "location": "subreddit",
         "forUserType": "moderator",
         "endpoint": "/internal/menu/post-create"
+      },
+      {
+        "label": "Find six most common nouns",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/noun-search"
       }
     ]
   },
+  "forms": {
+    "nounSearch": "/internal/menu/noun-results"
+  },
   "permissions": {
+        "redis": true,
     "reddit": {
       "enable": true,
       "asUser": [
@@ -45,6 +55,14 @@
       "domains": [
         "oath.reddit.com"
       ]
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "daily-post": {
+        "endpoint": "/internal/scheduler/daily-post",
+        "cron": "0 0 * * *"
+      }
     }
   },
   "triggers": {
