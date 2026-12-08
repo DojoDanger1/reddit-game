@@ -4,6 +4,7 @@ import { Context } from './context';
 import { context, reddit } from '@devvit/web/server';
 import { countDecrement, countGet, countIncrement } from './core/count';
 import { z } from 'zod';
+import { genPuzzle } from './genPuzzle';
 
 /**
  * Initialization of tRPC backend
@@ -59,6 +60,9 @@ export const appRouter = t.router({
     get: publicProcedure.query(async () => {
       return await countGet();
     }),
+  }),
+  genPuzzle: publicProcedure.query(async () => {
+    return await genPuzzle();
   }),
 });
 

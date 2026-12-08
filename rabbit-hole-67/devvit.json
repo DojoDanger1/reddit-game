@@ -1,6 +1,6 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "rabbit-hole-67",
+  "name": "rabbit-hole-68",
   "post": {
     "dir": "dist/client",
     "entrypoints": {
@@ -39,6 +39,12 @@
         "SUBMIT_COMMENT",
         "SUBSCRIBE_TO_SUBREDDIT"
       ]
+    },
+    "http" : {
+      "enable": true,
+      "domains": [
+        "oath.reddit.com"
+      ]
     }
   },
   "triggers": {
@@ -49,6 +55,6 @@
     "build": "vite build"
   },
   "dev": {
-    "subreddit": "rabbit_hole_67_dev"
+    "subreddit": "rabbit_hole_68_dev"
   }
 }

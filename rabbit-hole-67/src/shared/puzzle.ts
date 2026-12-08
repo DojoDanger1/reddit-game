@@ -61,6 +61,79 @@ export type Puzzle = {
  *   }
  * }
  */
+
+export function generatePuzzle(posts: any[], subreddits: any[], focus: string) {
+  // Your puzzle generation logic
+
+  // const randomPost = posts[
+  //   Math.floor(Math.random() * posts.length)
+  // ];
+
+  return {
+    number: 37,
+    date: '2026-12-07',
+    subreddits: [
+      {
+        name: subreddits[0].name,
+        description: subreddits[0].description,
+        subscribers: subreddits[0].subscribers,
+      },
+      {
+        name: subreddits[1].name,
+        description: subreddits[1].description,
+        subscribers: subreddits[1].subscribers,
+      },
+      {
+        name: subreddits[2].name,
+        description: subreddits[2].description,
+        subscribers: subreddits[2].subscribers,
+      },
+      {
+        name: subreddits[3].name,
+        description: subreddits[3].description,
+        subscribers: subreddits[3].subscribers,
+      },
+    ],
+    focus: focus,
+    posts: [
+      {
+        title: posts[0].title,
+        author: posts[0].authorName,
+        score: posts[0].score,
+      },
+      {
+        title: posts[1].title,
+        author: posts[1].authorName,
+        score: posts[1].score,
+      },
+      {
+        title: posts[2].title,
+        author: posts[2].authorName,
+        score: posts[2].score,
+      },
+      {
+        title: posts[3].title,
+        author: posts[3].authorName,
+        score: posts[3].score,
+      },
+    ],
+    words: {
+      options: ['pan', 'seasoning', 'egg', 'rust', 'skillet', 'oil'],
+      cloud: [
+        { word: 'pan', weight: 0.7 },
+        { word: 'egg', weight: 0.55 },
+        { word: 'seasoning', weight: 1 },
+        { word: 'oil', weight: 0.45 },
+        { word: 'rust', weight: 0.35 },
+        { word: 'skillet', weight: 0.3 },
+        { word: 'cornbread', weight: 0.2 },
+        { word: 'flaxseed', weight: 0.15 },
+        { word: 'lodge', weight: 0.15 },
+      ],
+    },
+  };
+}
+
 export const samplePuzzle: Puzzle = {
   number: 37,
   date: '2026-12-07',

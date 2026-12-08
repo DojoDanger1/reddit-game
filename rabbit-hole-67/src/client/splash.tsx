@@ -1,7 +1,7 @@
 import './rabbit-hole.css';
 
 import { showToast } from '@devvit/web/client';
-import { samplePuzzle } from '../shared/puzzle';
+import { trpc } from "./trpc";
 
 type RoundResult = 'hit' | 'close' | 'miss';
 
@@ -12,7 +12,7 @@ type TileInfo = {
   tag: string;
 };
 
-const puzzle = samplePuzzle;
+const puzzle = await trpc.genPuzzle.query();
 
 const roundNames = ['Subreddit', 'Post', 'Upvotes', 'Word'];
 const depthColors = ['#2c2f4a', '#23263d', '#1b1d30', '#141523', '#0e0f19'];
