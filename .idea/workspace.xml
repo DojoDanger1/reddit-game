@@ -1,7 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="3ffc1a70-9d0d-44ee-ab69-28b406f70352" name="Changes" comment="UI" />
+    <list default="true" id="3ffc1a70-9d0d-44ee-ab69-28b406f70352" name="Changes" comment="UI added as HTML">
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/.github/dependabot.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/.github/workflows/ci.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/.nvmrc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/.prettierrc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/AGENTS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/devvit.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/public/snoo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/public/transparent.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/game.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/game.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/global.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/rabbit-hole.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/splash.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/splash.test.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/splash.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/trpc.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/client/utils.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/context.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/core/count.test.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/core/count.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/core/post.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/routes/menu.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/routes/triggers.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/test.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/server/trpc.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/shared/puzzle.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/src/shared/transformer.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/tools/tsconfig.base.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/tools/tsconfig.client.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/tools/tsconfig.server.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/tools/tsconfig.shared.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/tools/tsconfig.vite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/vite.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rabbit-hole-67/vitest.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -40,6 +85,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -106,7 +152,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796660819411</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="UI added as HTML">
+      <option name="closed" value="true" />
+      <created>1796661004209</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796661004209</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -126,6 +180,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Commit test" />
     <MESSAGE value="UI" />
-    <option name="LAST_COMMIT_MESSAGE" value="UI" />
+    <MESSAGE value="UI added as HTML" />
+    <option name="LAST_COMMIT_MESSAGE" value="UI added as HTML" />
   </component>
 </project>
